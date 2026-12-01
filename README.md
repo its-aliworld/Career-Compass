@@ -1,6 +1,7 @@
 Career Compass
 Career Compass is a Hinglish dashboard for comparing career paths and software business ideas. Use it to test an idea, record what happened, and plan what to try next.
-Open the live app
+**[Open the live app](https://career-compass-ali.goodgranola32.chatgpt.site/)**
+
 How it works
 1. Set up your workspace. Add your career stage, available hours per week, and experiment budget in ₹.
 2. Explore your options. Answer guided self-assessment questions, track your skills, and compare job paths and business ideas. Starter options include Java backend, GenAI/LLM engineering, applied ML, and small software products.
